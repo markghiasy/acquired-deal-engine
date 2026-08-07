@@ -1,0 +1,89 @@
+{
+  "id": "conv-001",
+  "targetId": "tgt-001",
+  "channel": "email",
+  "stage": "rfi_fulfilled",
+  "messages": [
+    {
+      "from": "deals@acquired.com.au",
+      "to": "graham@meridiandoors.com.au",
+      "timestamp": "2026-07-18T09:12:00+10:00",
+      "relativeLabel": "21 days ago",
+      "subject": "Meridian Door Systems — a quiet conversation",
+      "direction": "outbound",
+      "status": "sent",
+      "body": "Graham,\n\nI've been looking closely at the industrial door and entrance systems market across metro Melbourne, and Meridian keeps coming up as one of the businesses that's actually built something durable — twenty-eight years, a real manufacturing capability, and a service book that doesn't depend on one big contract.\n\nI'm not writing with a proposal. I'm writing because businesses like yours usually reach a point where the owner starts thinking about the next five years, and the options tend to look better when they're considered early rather than under pressure.\n\nIf you've ever thought about what a step back might look like — whether that's in one year or five — I'd value a confidential conversation. No obligation, and nothing goes further than the two of us.\n\nIf you'd rather I didn't get in touch again, just reply \"no thanks\" and I won't.\n\nKind regards,\n\nAcquired\ndeals@acquired.com.au"
+    },
+    {
+      "from": "graham@meridiandoors.com.au",
+      "to": "deals@acquired.com.au",
+      "timestamp": "2026-07-22T16:48:00+10:00",
+      "relativeLabel": "17 days ago",
+      "subject": "RE: Meridian Door Systems — a quiet conversation",
+      "direction": "inbound",
+      "status": "received",
+      "body": "Not actively looking to sell but curious what you're seeing in the market. What's this about exactly?\n\nGraham"
+    },
+    {
+      "from": "deals@acquired.com.au",
+      "to": "graham@meridiandoors.com.au",
+      "timestamp": "2026-07-23T08:30:00+10:00",
+      "relativeLabel": "16 days ago",
+      "subject": "RE: Meridian Door Systems — a quiet conversation",
+      "direction": "outbound",
+      "status": "sent",
+      "body": "Fair question, and thanks for coming back to me.\n\nShort version: we buy and hold Australian industrial and building-services businesses. We're not a broker and we're not assembling a portfolio to flip — we take one business at a time and back the team that's already running it.\n\nWhat we're seeing in your part of the market is that founder-led manufacturers with a real service annuity are scarce, and most of the buyers circling are trade players who want to strip the workshop and keep the customer list. That's not us.\n\nHappy to spend twenty minutes on the phone and tell you what we're seeing on pricing and structure. If it's not useful, you've lost twenty minutes and I'll leave you alone.\n\nWould Thursday suit?"
+    },
+    {
+      "from": "graham@meridiandoors.com.au",
+      "to": "deals@acquired.com.au",
+      "timestamp": "2026-07-24T11:05:00+10:00",
+      "relativeLabel": "15 days ago",
+      "subject": "RE: Meridian Door Systems — a quiet conversation",
+      "direction": "inbound",
+      "status": "received",
+      "body": "Thursday works. After 3 is better for me — I'm on the floor most of the morning.\n\nG"
+    },
+    {
+      "from": "deals@acquired.com.au",
+      "to": "graham@meridiandoors.com.au",
+      "timestamp": "2026-07-30T17:20:00+10:00",
+      "relativeLabel": "9 days ago",
+      "subject": "Thanks for Thursday",
+      "direction": "outbound",
+      "status": "sent",
+      "body": "Graham,\n\nThanks for the time on Thursday — genuinely one of the more interesting conversations I've had this year.\n\nSo I've understood you correctly: Dale has been running day-to-day operations since FY23 and you're in the plant two or three days a week now, mostly on the manufacturing side and the larger install jobs. You're not in a hurry, but you're conscious that the next five years is the window where you'd want to have made a decision rather than had one made for you. And whatever happens, you want the team to land somewhere sensible.\n\nThat's a good position to be negotiating from, not a weak one.\n\nThe natural next step is a confidential look at the numbers — enough for us to say something concrete about value rather than talking in generalities. Nothing formal, nothing binding, and nothing that leaves our side.\n\nWould you be open to that?"
+    },
+    {
+      "from": "graham@meridiandoors.com.au",
+      "to": "deals@acquired.com.au",
+      "timestamp": "2026-08-01T09:41:00+10:00",
+      "relativeLabel": "7 days ago",
+      "subject": "RE: Thanks for Thursday",
+      "direction": "inbound",
+      "status": "received",
+      "body": "What would you need from me?\n\nG"
+    },
+    {
+      "from": "deals@acquired.com.au",
+      "to": "graham@meridiandoors.com.au",
+      "timestamp": "2026-08-01T14:15:00+10:00",
+      "relativeLabel": "7 days ago",
+      "subject": "RE: Thanks for Thursday",
+      "direction": "outbound",
+      "status": "sent",
+      "body": "Less than you'd think. Three years of P&L — FY23, FY24 and FY25 — is enough for a first view.\n\nThe lowest-friction path is usually read-only Xero access. Your bookkeeper can grant it in about two minutes, we pull the reports ourselves, and nobody has to assemble a pack. We only need the reports; we don't need to touch the ledger.\n\nIf you'd rather have an NDA in place first, that's completely fine — say the word and I'll send one over today. Some people prefer the paperwork up front and I'd rather you were comfortable.\n\nEither way, this stays between us."
+    },
+    {
+      "from": "graham@meridiandoors.com.au",
+      "to": "deals@acquired.com.au",
+      "timestamp": "2026-08-08T07:05:00+10:00",
+      "relativeLabel": "2 hours ago",
+      "subject": "RE: Thanks for Thursday",
+      "direction": "inbound",
+      "status": "received",
+      "attachmentEvent": true,
+      "body": "Fair enough. My bookkeeper will share the Xero reports — read only. Don't go spreading this around.\n\nG"
+    }
+  ]
+}

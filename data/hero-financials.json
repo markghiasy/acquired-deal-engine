@@ -1,0 +1,71 @@
+{
+  "company": "Meridian Door Systems Pty Ltd",
+  "currency": "AUD",
+  "annual": [
+    { "label": "Revenue", "fy23": 8575535, "fy24": 8067180, "fy25": 8973887, "fy26": 10035184, "fy27": 10336240, "emphasis": true },
+    { "label": "Cost of sales", "fy23": -3522556, "fy24": -3267873, "fy25": -3528971, "fy26": -3946306, "fy27": -4064695 },
+    { "label": "Gross profit", "fy23": 5052979, "fy24": 4799307, "fy25": 5444916, "fy26": 6088878, "fy27": 6271544 },
+    { "label": "Gross margin %", "fy23": 58.9, "fy24": 59.5, "fy25": 60.7, "fy26": 60.7, "fy27": 60.7, "isPercent": true },
+    { "label": "Operating expenses", "fy23": -4044345, "fy24": -4220843, "fy25": -4436211, "fy26": -4739127, "fy27": -4774441 },
+    { "label": "EBITDA", "fy23": 230380, "fy24": 111685, "fy25": 1008705, "fy26": 1349751, "fy27": 1497103, "emphasis": true },
+    { "label": "EBITDA margin %", "fy23": 2.7, "fy24": 1.4, "fy25": 11.2, "fy26": 13.5, "fy27": 14.5, "isPercent": true },
+    { "label": "Depreciation & amortisation", "fy23": -501183, "fy24": -459537, "fy25": -353090, "fy26": -353090, "fy27": -100000 },
+    { "label": "EBIT", "fy23": -270803, "fy24": -347852, "fy25": 655615, "fy26": 996661, "fy27": 1397103 },
+    { "label": "Finance costs", "fy23": -95043, "fy24": -121143, "fy25": -111282, "fy26": -111282, "fy27": -184157 },
+    { "label": "NPAT", "fy23": -280384, "fy24": -957571, "fy25": 718525, "fy26": 649761, "fy27": 903378, "emphasis": true }
+  ],
+  "normalisation": {
+    "annualisedBase": 1350000,
+    "cases": {
+      "conservative": { "ownerComp": -260000, "rentProxy": -150000, "addBacks": 70000, "normalised": 1010000 },
+      "mid": { "ownerComp": -225000, "rentProxy": -75000, "addBacks": 100000, "normalised": 1150000 },
+      "optimistic": { "ownerComp": -190000, "rentProxy": 0, "addBacks": 131000, "normalised": 1291000 }
+    }
+  },
+  "valuation": {
+    "multiples": [3.5, 4.0, 4.5, 5.0],
+    "baseMultiple": 4.5
+  },
+  "structure": {
+    "seniorDebtMultiple": 2.25,
+    "interestRatePa": 0.075,
+    "termMonths": 84,
+    "transactionFees": 155000,
+    "workingCapitalInjection": 200000
+  },
+  "workingCapitalDays": {
+    "dso": 60,
+    "dio": 85,
+    "dpo": 110,
+    "fy25Actual": { "dso": 69, "dio": 90, "dpo": 119 }
+  },
+  "openingBalanceSheet": {
+    "asAt": "30 Jun 25",
+    "cash": 52531,
+    "receivables": 1708047,
+    "inventory": 866083,
+    "otherCurrentAssets": 144174,
+    "nonCurrentAssets": 3097530,
+    "payables": 1153864,
+    "otherLiabilities": 3171084,
+    "netAssets": 1543417
+  },
+  "seasonality": [0.95, 1.0, 1.05, 1.1, 1.15, 0.8, 0.7, 0.95, 1.1, 1.0, 1.15, 1.05],
+  "monthLabels": ["Jul 25", "Aug 25", "Sep 25", "Oct 25", "Nov 25", "Dec 25", "Jan 26", "Feb 26", "Mar 26", "Apr 26", "May 26", "Jun 26"],
+  "assumptionAnchors": {
+    "cogsPctOfRevenue": 0.3932,
+    "employeeBenefitsFy26": 3200000,
+    "employeeBenefitsFy25": 3083434,
+    "employeeBenefitsGrowth": 0.038,
+    "propertyFy26": 90000,
+    "insuranceFy26": 272000,
+    "motorVehicleTravelPctOfRevenue": 0.047,
+    "otherExpensesPctOfRevenue": 0.0703,
+    "fy27RevenueGrowth": 0.03,
+    "taxRate": 0.25,
+    "newCoPpeAtFmv": 100000,
+    "newCoDaPerYear": 100000,
+    "fy26DaPerMonth": 29424,
+    "fy26FinanceCostPerMonth": 9274
+  }
+}

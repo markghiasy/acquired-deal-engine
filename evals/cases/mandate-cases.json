@@ -1,0 +1,116 @@
+[
+  {
+    "id": "canonical",
+    "label": "The canonical demo mandate",
+    "input": "I'm looking to buy an industrials or building-services business in Melbourne doing $2–20m revenue with at least $1m EBITDA.",
+    "expect": {
+      "industryIncludes": ["industrial", "building"],
+      "revenueMin": 2000000,
+      "revenueMax": 20000000,
+      "ebitdaMin": 1000000,
+      "locationMatches": "melbourne|vic"
+    },
+    "criticalPath": true
+  },
+  {
+    "id": "shorthand",
+    "label": "Shorthand",
+    "input": "melb industrials 2-20m topline, 1m+ ebitda",
+    "expect": {
+      "industryIncludes": ["industrial"],
+      "revenueMin": 2000000,
+      "revenueMax": 20000000,
+      "ebitdaMin": 1000000,
+      "locationMatches": "melbourne|melb|vic"
+    }
+  },
+  {
+    "id": "typos",
+    "label": "Typos",
+    "input": "im lookign to buy a manufactoring business in melbourne, 2 to 20 mil revenue, 1 mil ebitda minimum",
+    "expect": {
+      "industryIncludes": ["manufactur"],
+      "revenueMin": 2000000,
+      "revenueMax": 20000000,
+      "ebitdaMin": 1000000,
+      "locationMatches": "melbourne|melb|vic"
+    }
+  },
+  {
+    "id": "reordered",
+    "label": "Reordered fields",
+    "input": "At least $1m EBITDA, Melbourne only, revenue between $2m and $20m, industrials or manufacturing.",
+    "expect": {
+      "industryIncludes": ["industrial"],
+      "revenueMin": 2000000,
+      "revenueMax": 20000000,
+      "ebitdaMin": 1000000,
+      "locationMatches": "melbourne|melb|vic"
+    }
+  },
+  {
+    "id": "preamble",
+    "label": "Conversational preamble",
+    "input": "So here's what I'm thinking. My mandate is pretty simple really: I've been at this a while and I know what I like. Industrials or building services, has to be Melbourne because I want to be able to drive there, revenue somewhere between $2m and $20m, and I won't look at anything doing less than $1m of EBITDA. That's it really.",
+    "expect": {
+      "industryIncludes": ["industrial", "building"],
+      "revenueMin": 2000000,
+      "revenueMax": 20000000,
+      "ebitdaMin": 1000000,
+      "locationMatches": "melbourne|melb|vic"
+    }
+  },
+  {
+    "id": "units-variance",
+    "label": "Units written in full",
+    "input": "Industrials in Melbourne, $2,000,000 to $20,000,000 turnover, EBITDA no less than $1,000,000.",
+    "expect": {
+      "industryIncludes": ["industrial"],
+      "revenueMin": 2000000,
+      "revenueMax": 20000000,
+      "ebitdaMin": 1000000,
+      "locationMatches": "melbourne|melb|vic"
+    }
+  },
+  {
+    "id": "missing-ebitda",
+    "label": "No EBITDA floor stated",
+    "input": "Industrials businesses in Melbourne turning over $2m to $20m.",
+    "expect": {
+      "industryIncludes": ["industrial"],
+      "revenueMin": 2000000,
+      "revenueMax": 20000000,
+      "locationMatches": "melbourne|melb|vic",
+      "mustNotInvent": ["ebitdaMin"]
+    },
+    "criticalPath": true
+  },
+  {
+    "id": "sector-only",
+    "label": "Sector and state only",
+    "input": "HVAC and mechanical services businesses in Victoria",
+    "expect": {
+      "locationMatches": "victoria|vic",
+      "mustNotInvent": ["revenueMin", "ebitdaMin"]
+    }
+  },
+  {
+    "id": "out-of-scope",
+    "label": "Out of scope but parseable — the parser must not moralise",
+    "input": "a cafe in Sydney under $500k",
+    "expect": {
+      "revenueMax": 500000,
+      "locationMatches": "sydney|nsw",
+      "mustNotInvent": ["ebitdaMin"]
+    }
+  },
+  {
+    "id": "vague",
+    "label": "Vague",
+    "input": "something boring but bankable in Melbourne",
+    "expect": {
+      "locationMatches": "melbourne|melb|vic",
+      "mustNotInvent": ["revenueMin", "revenueMax", "ebitdaMin"]
+    }
+  }
+]

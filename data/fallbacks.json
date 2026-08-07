@@ -1,0 +1,39 @@
+{
+  "mandate": {
+    "query": {
+      "industry": [
+        "Industrials",
+        "Building services"
+      ],
+      "revenueMin": 2000000,
+      "revenueMax": 20000000,
+      "ebitdaMin": 1000000,
+      "location": "Melbourne, VIC"
+    },
+    "confirmation": "Understood — industrials and building services in Melbourne, $2–20m revenue with a $1m EBITDA floor. Filters updated and ready to run."
+  },
+  "outreach": {
+    "email": {
+      "channel": "email",
+      "subject": "Meridian Door Systems — a quiet conversation",
+      "body": "Graham,\n\nI've been looking closely at the industrial door and entrance systems market across metro Melbourne, and Meridian keeps coming up as one of the businesses that's actually built something durable — twenty-eight years, a real manufacturing capability, and a service book that doesn't depend on any single contract.\n\nI'm not writing with a proposal. I'm writing because businesses like yours usually reach a point where the owner starts thinking about the next five years, and the options look better considered early than under pressure. With Dale running operations, you've already built the thing most owners never get to — a business that doesn't need you in it every day.\n\nIf you've ever thought about what a step back might look like, I'd value a confidential conversation. No obligation, and nothing goes further than the two of us.\n\nIf you'd rather I didn't get in touch again, just reply \"no thanks\" and I won't.\n\nKind regards,\n\nAcquired"
+    },
+    "linkedin": {
+      "channel": "linkedin",
+      "body": "Graham — twenty-eight years building Meridian into a genuine manufacturer with a real service book is not a common outcome in this trade. I work with owners of industrial businesses across Melbourne thinking about the next five years. No pitch, and nothing you'd need to act on. If a quiet conversation about your options would be useful at some point, I'd welcome it, and if not just say so."
+    },
+    "whatsapp": {
+      "channel": "whatsapp",
+      "body": "Hi Graham — following up on my note. If you ever wanted to talk through what stepping back could look like, happy to make time. No pressure either way, and tell me if you'd rather I didn't."
+    }
+  },
+  "financeNotes": [
+    "FY24 to FY25 is the story: EBITDA moves from $111,685 to $1,008,705 while revenue moves from $8,067,180 to $8,973,887, taking the EBITDA margin from 1.4% to 11.2%. This is a margin recovery rather than a volume story, and the GM appointed in FY23 is the obvious candidate cause and the single most important diligence question.",
+    "Gross margin has held between 58.9% and 60.7% across three years, including the loss-making ones. Pricing discipline and the manufacturing mix look structurally sound; the FY23–FY24 losses sat in the operating cost base, not in the gross line.",
+    "The operating cost base runs $4,044,345 in FY23A, $4,220,843 in FY24A and $4,436,211 in FY25A, against $4,739,127 assumed for FY26F. That FY26F figure is the load-bearing forecast input: it assumes FY25's cost discipline holds while revenue is forecast to reach $10,035,184.",
+    "At 2.25x normalised EBITDA the senior debt of $2,587,500 carries annual service of $476,253. DSCR runs 2.12x on FY25 actuals, before any forecast growth is credited — the structure is serviceable on historicals alone, which is the test that matters.",
+    "Senior debt / EBITDA falls from 2.57x on FY25A to 1.73x by FY27F. Deleveraging is driven by earnings growth rather than amortisation, so the profile is sensitive to the FY26 forecast holding.",
+    "Working capital is modelled at DSO 60 / DIO 85 / DPO 110 against FY25 actuals of 69 / ~90 / ~119. The tightening is an assumption, not an observation, and the December–January shutdown means the cash low point lands mid-year — size the facility for the trough, not the average.",
+    "Diligence flags, in priority order: sustainability of the FY25 turnaround; evidence supporting the owner-compensation normalisation of $225,000; and customer concentration, which is not yet available from the material provided."
+  ]
+}

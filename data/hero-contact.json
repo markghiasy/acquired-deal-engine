@@ -1,0 +1,48 @@
+{
+  "id": "ct-001",
+  "targetId": "tgt-001",
+  "name": "Graham Mercer",
+  "role": "Founder & Managing Director",
+  "tenureYears": 28,
+  "linkedinUrl": "linkedin.com/in/graham-mercer-doors",
+  "facebookUrl": "facebook.com/meridiandoorsystems",
+  "email": "graham@meridiandoors.com.au",
+  "mobile": "+61 419 662 341",
+  "whatsapp": "+61 419 662 341",
+  "enrichmentSources": [
+    "Firmable director record",
+    "ASIC company extract",
+    "LinkedIn scan",
+    "Website team page"
+  ],
+  "buySideSignals": [
+    {
+      "signal": "Owner tenure 28 years",
+      "source": "ASIC + LinkedIn",
+      "weight": "high"
+    },
+    {
+      "signal": "GM in place (Dale Whitfield, appointed FY23)",
+      "source": "LinkedIn + website",
+      "weight": "high"
+    },
+    {
+      "signal": "Owner age band 60+",
+      "source": "Inferred",
+      "weight": "medium"
+    },
+    {
+      "signal": "No next-generation family in the business",
+      "source": "LinkedIn scan",
+      "weight": "medium"
+    },
+    {
+      "signal": "Recent plant investment paused",
+      "source": "Planning records scan",
+      "weight": "low"
+    }
+  ],
+  "ripenessScore": 86,
+  "gmInPlace": true,
+  "ownerOutOfBusiness": false
+}

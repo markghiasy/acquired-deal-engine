@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-ink-900 text-bright antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04";
+  }
+
+  /* Numbers align in columns everywhere — this is a terminal, not a blog. */
+  .tnum {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-ink-900;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-ink-600 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-ink-500;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply bg-ink-800 border border-ink-600 rounded-lg;
+  }
+
+  .panel-header {
+    @apply px-5 py-3 border-b border-ink-600 flex items-center justify-between gap-3;
+  }
+
+  .label-xs {
+    @apply text-2xs uppercase tracking-[0.14em] text-muted font-medium;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2
+           text-sm font-medium transition-colors disabled:opacity-40
+           disabled:cursor-not-allowed;
+  }
+
+  .btn-primary {
+    @apply btn bg-mint text-ink-900 hover:bg-mint-dim hover:text-bright;
+  }
+
+  .btn-ghost {
+    @apply btn border border-ink-600 text-bright hover:bg-ink-700 hover:border-ink-500;
+  }
+
+  .btn-amber {
+    @apply btn bg-amber text-ink-900 hover:bg-amber-dim hover:text-bright;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded px-2 py-0.5 text-2xs
+           font-medium tracking-wide border;
+  }
+
+  .input-dark {
+    @apply w-full bg-ink-900 border border-ink-600 rounded-md px-3 py-2 text-sm
+           text-bright placeholder:text-muted/60 focus:outline-none
+           focus:border-mint-dim focus:ring-1 focus:ring-mint-dim;
+  }
+
+  .fin-table {
+    @apply w-full text-sm tnum border-separate border-spacing-0;
+  }
+
+  .fin-table th {
+    @apply text-2xs uppercase tracking-[0.12em] text-muted font-medium
+           px-3 py-2 text-right whitespace-nowrap border-b border-ink-600;
+  }
+
+  /* Narrow panels / prose columns: wrap instead of forcing a scrollbar.
+     Currency cells are short enough that they never wrap in practice. */
+  .fin-table-wrap th,
+  .fin-table-wrap td {
+    @apply whitespace-normal align-top;
+  }
+
+  .fin-table-wrap th {
+    @apply align-bottom;
+  }
+
+  .fin-table td {
+    @apply px-3 py-1.5 text-right whitespace-nowrap border-b border-ink-700/60;
+  }
+
+  .fin-table .row-label {
+    @apply text-left text-bright/85 font-normal;
+  }
+}
+
+@layer utilities {
+  .animate-live-dot {
+    animation: live-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  @keyframes live-pulse {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.35;
+    }
+  }
+
+  .animate-rise {
+    animation: rise 0.35s ease-out both;
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-sweep {
+    animation: sweep 1.1s ease-in-out infinite;
+  }
+
+  @keyframes sweep {
+    0% {
+      transform: translateX(-100%);
+    }
+    100% {
+      transform: translateX(300%);
+    }
+  }
+}
