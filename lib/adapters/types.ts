@@ -1,6 +1,8 @@
 import type {
+  Buyer,
   Contact,
   Conversation,
+  CreditFile,
   DataRoomFile,
   MandateQuery,
   Target,
@@ -25,6 +27,15 @@ export interface GmailAdapter {
 
 export interface XeroAdapter {
   getSharedFiles(targetId: string): Promise<DataRoomFile[]>;
+}
+
+/** Many buyers may be assessed against one target — hence an array. */
+export interface BuyerAdapter {
+  getBuyers(targetId: string): Promise<Buyer[]>;
+}
+
+export interface CreditBureauAdapter {
+  getCreditFile(buyerId: string): Promise<CreditFile | null>;
 }
 
 /** A single labelled step in a "thinking" sequence. */

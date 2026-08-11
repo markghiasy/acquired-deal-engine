@@ -15,6 +15,12 @@ const LAYERS: { id: LayerId; n: number; label: string; blurb: string }[] = [
   { id: "enrichment", n: 3, label: "Enrichment", blurb: "Owner + ripeness" },
   { id: "outreach", n: 4, label: "Outreach", blurb: "AI SDR + inbox" },
   { id: "deal-room", n: 5, label: "Deal Room", blurb: "Data room + model" },
+  {
+    id: "buyer-assessment",
+    n: 6,
+    label: "Buyer Assessment",
+    blurb: "Ability to close",
+  },
 ];
 
 function Wordmark() {
@@ -122,7 +128,7 @@ export function TopBar() {
   const idx = current ? LAYERS.indexOf(current) : -1;
 
   const statusTone =
-    status === "MODELLED"
+    status === "MODELLED" || status === "SUBMISSION PACKAGED"
       ? "mint"
       : status === "NO DEAL"
         ? "neutral"

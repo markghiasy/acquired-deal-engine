@@ -87,6 +87,7 @@ export default function DealRoomPage() {
           modelled={Boolean(d.financeModel)}
           running={running}
           onRun={() => setRunning(true)}
+          onAssessBuyer={() => router.push("/buyer-assessment")}
         />
 
         <div className="min-w-0">
@@ -148,12 +149,14 @@ function DataRoom({
   modelled,
   running,
   onRun,
+  onAssessBuyer,
 }: {
   files: DataRoomFile[];
   allLanded: boolean;
   modelled: boolean;
   running: boolean;
   onRun: () => void;
+  onAssessBuyer: () => void;
 }) {
   return (
     <Panel
@@ -209,9 +212,18 @@ function DataRoom({
 
       <div className="mt-4 pt-4 border-t border-ink-600">
         {modelled ? (
-          <div className="flex items-center gap-2 text-2xs text-mint">
-            <span>✓</span>
-            Model built and balanced
+          <div className="space-y-3">
+            <div className="flex items-center gap-2 text-2xs text-mint">
+              <span>✓</span>
+              Model built and balanced
+            </div>
+            <button className="btn-primary w-full" onClick={onAssessBuyer}>
+              Assess buyer
+            </button>
+            <p className="text-2xs text-muted leading-relaxed">
+              The deal is bankable on its own merits. The buyer assessment is a
+              separate question — can this buyer close it.
+            </p>
           </div>
         ) : (
           <button

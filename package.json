@@ -11,10 +11,12 @@
     "demo:check": "node scripts/demo-check.mjs"
   },
   "overrides": {
-    "postcss": "^8.5.23"
+    "postcss": "^8.5.23",
+    "uuid": "^11.1.1"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.116.0",
+    "exceljs": "^4.4.0",
     "next": "^15.5.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",

@@ -9,6 +9,7 @@ import {
   type ReactNode,
 } from "react";
 import type {
+  BuyerAssessment,
   Channel,
   Contact,
   Conversation,
@@ -27,7 +28,8 @@ export type LayerId =
   | "targets"
   | "enrichment"
   | "outreach"
-  | "deal-room";
+  | "deal-room"
+  | "buyer-assessment";
 
 export type LayerState = "locked" | "active" | "done";
 
@@ -54,6 +56,11 @@ interface DealState {
   activeCase: NormalisationCase;
 
   selectedTargetId: string | null;
+
+  // Layer 6
+  buyerAssessment: BuyerAssessment | null;
+  selectedBuyerId: string | null;
+  submissionPackaged: boolean;
 }
 
 interface DealActions {
@@ -70,6 +77,9 @@ interface DealActions {
   setFinanceModel: (m: FinanceModel) => void;
   setCreditNotes: (n: string[], source: "live" | "fallback") => void;
   setActiveCase: (c: NormalisationCase) => void;
+  setBuyerAssessment: (a: BuyerAssessment) => void;
+  selectBuyer: (id: string | null) => void;
+  markPackaged: () => void;
   reset: () => void;
 }
 
@@ -91,6 +101,9 @@ const initialState: DealState = {
   creditNotesSource: null,
   activeCase: "mid",
   selectedTargetId: null,
+  buyerAssessment: null,
+  selectedBuyerId: null,
+  submissionPackaged: false,
 };
 
 const DealContext = createContext<(DealState & DealActions) | null>(null);
@@ -185,6 +198,26 @@ export function DealProvider({ children }: { children: ReactNode }) {
     [],
   );
 
+  const setBuyerAssessment = useCallback(
+    (a: BuyerAssessment) =>
+      setState((s) => ({
+        ...s,
+        buyerAssessment: a,
+        selectedBuyerId: a.buyer.id,
+      })),
+    [],
+  );
+
+  const selectBuyer = useCallback(
+    (id: string | null) => setState((s) => ({ ...s, selectedBuyerId: id })),
+    [],
+  );
+
+  const markPackaged = useCallback(
+    () => setState((s) => ({ ...s, submissionPackaged: true })),
+    [],
+  );
+
   const reset = useCallback(() => setState(initialState), []);
 
   const value = useMemo(
@@ -203,6 +236,9 @@ export function DealProvider({ children }: { children: ReactNode }) {
       setFinanceModel,
       setCreditNotes,
       setActiveCase,
+      setBuyerAssessment,
+      selectBuyer,
+      markPackaged,
       reset,
     }),
     [
@@ -220,6 +256,9 @@ export function DealProvider({ children }: { children: ReactNode }) {
       setFinanceModel,
       setCreditNotes,
       setActiveCase,
+      setBuyerAssessment,
+      selectBuyer,
+      markPackaged,
       reset,
     ],
   );
@@ -253,12 +292,21 @@ export function useLayerStates(): Record<LayerId, LayerState> {
       : d.dealRoomUnlocked
         ? "active"
         : "locked",
+    // The buyer can only be assessed against a modelled deal — the equity
+    // requirement doesn't exist until the finance agent has run.
+    "buyer-assessment": d.submissionPackaged
+      ? "done"
+      : d.financeModel
+        ? "active"
+        : "locked",
   };
 }
 
 /** The hero deal's status pill in the top bar. */
 export function useHeroStatus(): string {
   const d = useDeal();
+  if (d.submissionPackaged) return "SUBMISSION PACKAGED";
+  if (d.buyerAssessment) return "BUYER ASSESSED";
   if (d.financeModel) return "MODELLED";
   if (d.dealRoomUnlocked) return "RFI FULFILLED";
   if (d.threadOpened) return "WARM";

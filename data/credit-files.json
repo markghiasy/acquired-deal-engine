@@ -1,0 +1,16 @@
+{
+  "byr-001": {
+    "bureau": "Equifax",
+    "score": 855,
+    "scoreMin": 0,
+    "scoreMax": 1200,
+    "band": "Excellent",
+    "reportDate": "2026-08-11",
+    "fileAgeYears": 26,
+    "enquiries12m": 2,
+    "defaults": 0,
+    "judgments": 0,
+    "bankruptcies": 0,
+    "adverseEvents": []
+  }
+}

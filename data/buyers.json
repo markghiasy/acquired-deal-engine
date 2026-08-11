@@ -1,0 +1,106 @@
+[
+  {
+    "id": "byr-001",
+    "targetId": "tgt-001",
+    "name": "John Smith",
+    "role": "Operating executive — industrial manufacturing",
+    "location": "Brighton VIC 3186",
+    "background": [
+      "22 years in industrial manufacturing and building products",
+      "Former General Manager, national access & entrance systems business (revenue $34m, headcount 140)",
+      "Led two bolt-on acquisitions and a full ERP replacement in that role",
+      "Trade background — fitting & turning — before moving into management"
+    ],
+    "matchNotes": [
+      "Sector-adjacent: entrance systems is the same install-and-service model as Meridian's book",
+      "GM already in place (Dale Whitfield, appointed FY23), so the buyer is not the operating dependency",
+      "Buyer intends to retain the Dandenong South site and the service fleet",
+      "Equity contribution of 53.2% of total uses is well above the 30% a business bank typically looks for"
+    ],
+    "liquid": [
+      {
+        "label": "Cash at bank",
+        "value": 850000,
+        "note": "Proceeds of a prior equity holding, held on deposit since Nov 2025."
+      },
+      {
+        "label": "Listed shares & managed funds",
+        "value": 320000,
+        "note": "Realisable within the settlement window; no restricted or escrowed holdings."
+      }
+    ],
+    "properties": [
+      {
+        "label": "Principal residence — Brighton VIC",
+        "kind": "Principal residence",
+        "marketValue": 2400000,
+        "mortgageBalance": 780000,
+        "maxLvr": 0.8,
+        "releasedToFundEquity": true
+      },
+      {
+        "label": "Investment property — Mount Waverley VIC",
+        "kind": "Investment property",
+        "marketValue": 950000,
+        "mortgageBalance": 420000,
+        "maxLvr": 0.8,
+        "releasedToFundEquity": true
+      }
+    ],
+    "superannuation": {
+      "label": "Self-managed superannuation fund",
+      "balance": 1150000,
+      "exclusionNote": "Excluded from cash-to-close. Superannuation cannot fund equity in a trading company the member controls — the sole purpose test and the in-house asset rules both bite — and SIS reg 13.14 prohibits a charge over fund assets, so the balance cannot be offered as security either. It counts towards net worth and nothing else.",
+      "arrangement": "The fund will acquire the Dandenong South premises as business real property under a separate contract at market value, on arm's-length commercial terms, with the operating company as tenant. Business real property is a permitted exception to the in-house asset rules. This sits outside the senior facility and outside the enterprise value."
+    },
+    "otherAssets": [
+      {
+        "label": "Motor vehicles & contents",
+        "value": 180000
+      }
+    ],
+    "liabilities": [
+      {
+        "label": "Mortgage — Brighton VIC",
+        "value": 780000
+      },
+      {
+        "label": "Mortgage — Mount Waverley VIC",
+        "value": 420000
+      },
+      {
+        "label": "Motor vehicle loan",
+        "value": 45000
+      },
+      {
+        "label": "Credit cards",
+        "value": 12000
+      }
+    ],
+    "guarantee": {
+      "form": "Unsecured personal guarantee — personal covenant",
+      "limit": "Unlimited as to the senior facility",
+      "supportedBy": [
+        "General security agreement over Meridian Door Systems Pty Ltd",
+        "Charge over the buyer's shares in the acquisition vehicle",
+        "Residual net worth of $4,593,000, of which $1,150,000 is superannuation and not chargeable"
+      ],
+      "basisNote": "Both properties are drawn to the 80% policy ceiling to fund the equity contribution, so neither retains unencumbered headroom to secure a further charge. The same equity cannot be both cash-in and collateral. The guarantee is therefore offered as a personal covenant supported by the security package above — the buyer is willing to give it and has the net worth to stand behind it.",
+      "contingentLiabilities": "None disclosed. No existing guarantees, no external directorships, no litigation."
+    },
+    "bridge": [
+      {
+        "label": "Vendor finance — deferred consideration",
+        "amount": 300000,
+        "terms": "24 months, 6.0% p.a., interest-only for 12 months then amortising, fully subordinated to the senior facility",
+        "note": "Agreed in principle with the vendor. Also serves as a retention mechanism over the handover period."
+      }
+    ],
+    "alternativesConsidered": [
+      "Co-investor for a minority stake — rejected; the buyer wants undiluted control",
+      "Second mortgage over the investment property — unavailable; drawn to policy ceiling",
+      "Mezzanine facility — rejected on cost against a shortfall this size",
+      "SMSF contribution to equity — not permitted; see the superannuation note"
+    ]
+  }
+]
